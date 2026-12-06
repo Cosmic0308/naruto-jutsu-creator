@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shinobi Jutsu Creator</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <h1>SHINOBI</h1>
+      <p>JUTSU CREATOR</p>
+    </header>
+    <main id="game">
+      <section class="welcome">
+        <h2>Welcome Shinobi!</h2>
+        <p>Create your own jutsu and test your abilities</p>
+      </section>
+
+      <section class="panel">
+        <h2>01. Chakra Nature</h2>
+        <p>Choose your elemental chakra</p>
+
+        <div class="button-group">
+          <button data-nature="fire">Fire</button>
+          <button data-nature="water">Water</button>
+          <button data-nature="wind">Wind</button>
+          <button data-nature="earth">Earth</button>
+          <button data-nature="lightning">Lightning</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>02. Hand Signs</h2>
+        <p>Combine hand signs to create a jutsu.</p>
+
+        <div class="button-group">
+          <button data-sign="ram">Ram</button>
+          <button data-sign="snake">Snake</button>
+          <button data-sign="tiger">Tiger</button>
+          <button data-sign="bird">Bird</button>
+          <button data-sign="horse">Horse</button>
+        </div>
+
+        <div id="sign-preview">
+          <p>your hand sign sequence will appear here !</p>
+        </div>
+
+        <button id="clear-signs">Clear Signs</button>
+      </section>
+
+      <section class="panel">
+        <h2>03. Jutsu Preview</h2>
+        <div id="jutsu-preview">
+          <div id="chakra-canvas"></div>
+          <p id="jutsu-details">Your jutsu will appear here.</p>
+        </div>
+        <button id="create-jutsu">Create Jutsu</button>
+      </section>
+
+      <section class="panel">
+        <h2>04. Training Battle</h2>
+        <button id="enter-arena">Enter Training Arena</button>
+      </section>
+    </main>
+
+    <section id="arena-screen" style="display: none">
+      <h1>TRAINING ARENA</h1>
+
+      <div id="arena-canvas"></div>
+
+      <div class="arena-controls">
+        <p id="arena-status">Welcome to the Training Arena!</p>
+
+        <div class="arena-health-container">
+          <div class="arena-health-heading">
+            <span>TRAINING DUMMY</span>
+            <span> HP: <span id="arena-enemy-hp">100</span>/100 </span>
+          </div>
+
+          <div class="arena-health-bar">
+            <div id="arena-health-fill"></div>
+          </div>
+        </div>
+
+        <button id="arena-attack">Use Jutsu</button>
+
+        <button id="return-creator">Return to Creator</button>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
