@@ -173,7 +173,7 @@ chakraButtons.forEach(function (button) {
 
 //HAND SIGNS
 let selectedSigns: string[] = [];
-const signButtons = document.querySelectorAll<HTMLButtonElement>("[data-sign");
+const signButtons = document.querySelectorAll<HTMLButtonElement>("[data-sign]");
 const signPreview = document.getElementById("sign-preview");
 
 signButtons.forEach(function (button) {
@@ -771,8 +771,10 @@ function animateArena() {
 
     impactTime -= 0.06;
 
-    (impactEffect.material as THREE.MeshBasicMaterial).opacity =
-    Math.max(0, impactTime * 0.8);
+    (impactEffect.material as THREE.MeshBasicMaterial).opacity = Math.max(
+      0,
+      impactTime * 0.8
+    );
 
     if (impactTime <= 0) {
       arenaScene.remove(impactEffect);
