@@ -1,3 +1,4 @@
+import "./style.css";
 import * as THREE from "three";
 const creatorScreen = document.getElementById("game");
 const scene = new THREE.Scene();
